@@ -1,0 +1,245 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: linear-gradient(
+        135deg,
+        #fff0f5,
+        #ffd6e4,
+        #ffe4ec
+    );
+    color: #873653;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    position: relative;
+    z-index: 20;
+}
+
+nav h2 {
+    font-size: 23px;
+}
+
+button {
+    background: #d94d7c;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ae315e;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 20px #d94d7c55;
+}
+
+.hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+}
+
+.small {
+    letter-spacing: 4px;
+    font-size: 11px;
+    margin-bottom: 20px;
+    color: #b45b7c;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 8vw, 75px);
+    margin: 20px 0;
+    animation: fadeIn 2s ease;
+}
+
+.subtitle {
+    max-width: 550px;
+    line-height: 1.8;
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.scroll-text {
+    margin-top: 45px;
+    font-size: 13px;
+    animation: pulse 2s infinite;
+}
+
+section {
+    padding: 85px 20px;
+}
+
+.message {
+    background: #ffffff70;
+}
+
+.message h2,
+.reasons h2,
+.final h2 {
+    font-size: clamp(27px, 5vw, 38px);
+    margin-bottom: 30px;
+}
+
+.letter {
+    max-width: 700px;
+    margin: auto;
+    padding: 35px;
+    background: #fffafd;
+    border-radius: 20px;
+    box-shadow: 0 10px 35px #c76b8930;
+    line-height: 2;
+    font-size: 17px;
+    text-align: left;
+}
+
+.letter p {
+    margin-bottom: 20px;
+}
+
+.signature {
+    text-align: right;
+    color: #d94d7c;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    width: 250px;
+    background: #fffafd;
+    padding: 35px 22px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px #d77b9b30;
+    transition: 0.4s;
+}
+
+.card:hover {
+    transform: translateY(-12px);
+}
+
+.card span {
+    font-size: 42px;
+}
+
+.card h3 {
+    margin: 18px 0;
+}
+
+.card p {
+    line-height: 1.7;
+}
+
+.final {
+    background: #ffffff70;
+}
+
+.final p:not(.small) {
+    margin: 20px;
+    line-height: 1.7;
+}
+
+#finalMessage {
+    max-width: 700px;
+    margin: 35px auto 0;
+    color: #d63370;
+    line-height: 1.5;
+    animation: fadeIn 1.5s ease;
+}
+
+footer {
+    padding: 30px 15px;
+    font-size: 14px;
+}
+
+.heart {
+    position: fixed;
+    bottom: -40px;
+    pointer-events: none;
+    z-index: 10;
+    animation: floatUp 6s linear forwards;
+}
+
+@keyframes floatUp {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes pulse {
+    50% {
+        opacity: 0.5;
+    }
+}
+
+@media (max-width: 600px) {
+
+    nav {
+        padding: 15px;
+    }
+
+    nav h2 {
+        font-size: 18px;
+    }
+
+    nav button {
+        padding: 11px 15px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 80vh;
+    }
+
+    .letter {
+        padding: 22px;
+        font-size: 16px;
+    }
+
+    .cards {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .card {
+        width: min(100%, 320px);
+    }
+}
